@@ -3,6 +3,7 @@ import json
 import logging
 import numpy as np
 import pandas as pd
+from concurrent.futures import ThreadPoolExecutor
 from typing import List, Dict, Any
 from dotenv import load_dotenv
 
@@ -108,20 +109,19 @@ def run_evaluation() -> None:
     pipeline_b = RAGPipeline(version="B")
     evaluator = Evaluator()
 
-    results_a = []
-    results_b = []
+    def _eval_single(pipeline: RAGPipeline, item: Dict[str, Any]) -> Dict[str, Any]:
+        out = pipeline.retrieve_and_generate(item["question"], item_data=item)
+        return evaluator.evaluate_item(out, item)
 
-    logger.info("Evaluating Pipeline A (Baseline)...")
-    for item in eval_set:
-        out_a = pipeline_a.retrieve_and_generate(item["question"], item_data=item)
-        eval_a = evaluator.evaluate_item(out_a, item)
-        results_a.append(eval_a)
+    max_workers = int(os.getenv("EVAL_MAX_WORKERS", "4"))
 
-    logger.info("Evaluating Pipeline B (Candidate)...")
-    for item in eval_set:
-        out_b = pipeline_b.retrieve_and_generate(item["question"], item_data=item)
-        eval_b = evaluator.evaluate_item(out_b, item)
-        results_b.append(eval_b)
+    logger.info(f"Evaluating Pipeline A (Baseline) with {max_workers} workers...")
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        results_a = list(executor.map(lambda item: _eval_single(pipeline_a, item), eval_set))
+
+    logger.info(f"Evaluating Pipeline B (Candidate) with {max_workers} workers...")
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        results_b = list(executor.map(lambda item: _eval_single(pipeline_b, item), eval_set))
 
     # Save question-by-question JSON detail files
     os.makedirs("results", exist_ok=True)

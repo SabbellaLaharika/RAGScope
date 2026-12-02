@@ -3,39 +3,39 @@
     "id": "hotpot_1",
     "generated_answer": "Based on the provided context, the answer is Apple Inc..",
     "retrieved_context_titles": [
-      "Microsoft Origins",
-      "Gregor Mendel Genetics Experiments",
-      "Apple Inc. History"
+      "Silver Chemical Properties",
+      "Julius Caesar Timeline",
+      "Apple Inc. History",
+      "Microsoft Origins"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 123.72
+      "latency_ms": 129.66
     }
   },
   {
     "id": "hotpot_2",
     "generated_answer": "Based on the provided context, the answer is No, Christopher Nolan was born in London, United Kingdom..",
     "retrieved_context_titles": [
-      "Moons of Jupiter Astronomy",
-      "James Webb Space Telescope Launch",
-      "Christopher Nolan Biography",
-      "Quentin Tarantino Biography"
+      "Quentin Tarantino Biography",
+      "Boeing 747 History",
+      "Christopher Nolan Biography"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 133.92
+      "latency_ms": 125.15
     }
   },
   {
     "id": "hotpot_3",
     "generated_answer": "Based on the provided context, the answer is The Nile River.",
     "retrieved_context_titles": [
-      "Economic History of Great Britain",
-      "Apple Inc. History",
+      "On the Origin of Species Publication",
+      "Nineteen Eighty-Four Background",
       "Amazon River Facts",
       "Nile River Overview"
     ],
@@ -43,30 +43,31 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 130.33
+      "latency_ms": 125.35
     }
   },
   {
     "id": "hotpot_4",
     "generated_answer": "Based on the provided context, the answer is Before.",
     "retrieved_context_titles": [
+      "Proton Physical Properties",
+      "Valley of the Kings Geography",
       "Albert Einstein Nobel Prize",
-      "Julius Caesar Timeline",
       "Niels Bohr Physics Career"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 115.55
+      "latency_ms": 161.4
     }
   },
   {
     "id": "hotpot_5",
     "generated_answer": "Based on the provided context, the answer is Tokyo.",
     "retrieved_context_titles": [
-      "Airbus A300 Development",
-      "Reign of Shah Jahan",
+      "On the Origin of Species Publication",
+      "K2 Geography",
       "Demographics of Tokyo",
       "Demographics of New York City"
     ],
@@ -74,15 +75,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 142.38
+      "latency_ms": 124.34
     }
   },
   {
     "id": "hotpot_6",
     "generated_answer": "Based on the provided context, the answer is Boeing 747.",
     "retrieved_context_titles": [
-      "Galileo Galilei Biography",
-      "Danube River Geography",
+      "13th Century English History",
+      "University of Oxford Founding",
       "Boeing 747 History",
       "Airbus A300 Development"
     ],
@@ -90,47 +91,47 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 133.48
+      "latency_ms": 153.45
     }
   },
   {
     "id": "hotpot_7",
     "generated_answer": "Based on the provided context, the answer is Yes, both are located in Egypt..",
     "retrieved_context_titles": [
-      "Economic History of Great Britain",
-      "Geography of the Atlantic Ocean",
+      "Leonardo da Vinci Chronology",
+      "Microsoft Origins",
       "Giza Pyramid Complex",
       "Valley of the Kings Geography"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 1,
-      "latency_ms": 116.37
+      "groundedness": 0,
+      "latency_ms": 153.61
     }
   },
   {
     "id": "hotpot_8",
     "generated_answer": "Based on the provided context, the answer is Oxford University.",
     "retrieved_context_titles": [
-      "Magna Carta Signing",
-      "Economic History of Great Britain",
+      "Quentin Tarantino Biography",
+      "Brazil National Football Team",
       "University of Oxford Founding",
       "Harvard University History"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 1,
-      "latency_ms": 132.54
+      "groundedness": 0,
+      "latency_ms": 147.64
     }
   },
   {
     "id": "hotpot_9",
     "generated_answer": "Based on the provided context, the answer is Richard Nixon.",
     "retrieved_context_titles": [
-      "Liver Metabolic Functions",
-      "Geography of the Atlantic Ocean",
+      "Hubble Space Telescope Launch",
+      "Cinema of Italy History",
       "Apollo 11 Mission Overview",
       "Presidency of Richard Nixon"
     ],
@@ -138,15 +139,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 134.75
+      "latency_ms": 125.94
     }
   },
   {
     "id": "hotpot_10",
     "generated_answer": "Based on the provided context, the answer is Gold.",
     "retrieved_context_titles": [
-      "Leonardo da Vinci Chronology",
-      "Demographics of New York City",
+      "Mercury Chemical Elements",
+      "Moons of Saturn Discovery",
       "Gold Chemical Properties",
       "Silver Chemical Properties"
     ],
@@ -154,15 +155,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 134.83
+      "latency_ms": 141.5
     }
   },
   {
     "id": "hotpot_11",
     "generated_answer": "Based on the provided context, the answer is After.",
     "retrieved_context_titles": [
-      "Albert Einstein Nobel Prize",
-      "Geography of North America",
+      "Apollo 11 Mission Overview",
+      "Boeing 747 History",
       "Eiffel Tower Construction",
       "Statue of Liberty Dedication"
     ],
@@ -170,47 +171,47 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 131.59
+      "latency_ms": 135.45
     }
   },
   {
     "id": "hotpot_12",
     "generated_answer": "Based on the provided context, the answer is Brazil.",
     "retrieved_context_titles": [
-      "Apollo 11 Mission Overview",
-      "James Webb Space Telescope Launch",
+      "Julius Caesar Timeline",
+      "Demographics of Tokyo",
       "Brazil National Football Team",
       "Germany National Football Team"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 0,
-      "latency_ms": 123.85
+      "groundedness": 1,
+      "latency_ms": 154.55
     }
   },
   {
     "id": "hotpot_13",
     "generated_answer": "Based on the provided context, the answer is William Shakespeare, in the 17th century (circa 1600)..",
     "retrieved_context_titles": [
-      "Electron Mass Measurement",
-      "Gold Chemical Properties",
+      "World War I Outbreak",
+      "Danube River Geography",
       "Hamlet Composition",
       "William Shakespeare Works"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 1,
-      "latency_ms": 139.76
+      "groundedness": 0,
+      "latency_ms": 157.68
     }
   },
   {
     "id": "hotpot_14",
     "generated_answer": "Based on the provided context, the answer is K2.",
     "retrieved_context_titles": [
-      "Genomics History Timeline",
-      "Valley of the Kings Geography",
+      "Chernobyl Disaster Date",
+      "Apollo 11 Mission Overview",
       "K2 Geography",
       "Mount Kilimanjaro Elevation"
     ],
@@ -218,14 +219,14 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 139.47
+      "latency_ms": 150.23
     }
   },
   {
     "id": "hotpot_15",
     "generated_answer": "Based on the provided context, the answer is No, Alexander lived in the 4th century BC while Julius Caesar lived in the 1st century BC..",
     "retrieved_context_titles": [
-      "Nile River Overview",
+      "Titanium Physical Properties",
       "Ford Model T Production History",
       "Alexander the Great Chronology",
       "Julius Caesar Timeline"
@@ -234,15 +235,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 121.64
+      "latency_ms": 151.56
     }
   },
   {
     "id": "hotpot_16",
     "generated_answer": "Based on the provided context, the answer is Hubble Space Telescope.",
     "retrieved_context_titles": [
-      "Hamlet Composition",
-      "Academy Award for Best International Feature Film",
+      "1930 FIFA World Cup",
+      "Titanium Physical Properties",
       "Hubble Space Telescope Launch",
       "James Webb Space Telescope Launch"
     ],
@@ -250,15 +251,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 139.55
+      "latency_ms": 131.63
     }
   },
   {
     "id": "hotpot_17",
     "generated_answer": "Based on the provided context, the answer is Yes, Lake Baikal is the deepest lake in the world..",
     "retrieved_context_titles": [
-      "History of Python",
-      "Linux Kernel Initial Release",
+      "Principia Mathematica Publication",
+      "Germany National Football Team",
       "Lake Baikal Hydrology",
       "Lake Superior Physical Characteristics"
     ],
@@ -266,15 +267,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 119.6
+      "latency_ms": 129.78
     }
   },
   {
     "id": "hotpot_18",
     "generated_answer": "Based on the provided context, the answer is Linux.",
     "retrieved_context_titles": [
-      "Ford Model T Production History",
-      "Amazon River Facts",
+      "Galileo Galilei Biography",
+      "Demographics of Tokyo",
       "Linux Kernel Initial Release",
       "Windows NT Development History"
     ],
@@ -282,15 +283,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 128.92
+      "latency_ms": 155.59
     }
   },
   {
     "id": "hotpot_19",
     "generated_answer": "Based on the provided context, the answer is Yes, both Marie Curie and Pierre Curie shared the 1903 Nobel Prize in Physics..",
     "retrieved_context_titles": [
-      "Presidency of Richard Nixon",
-      "Titanium Physical Properties",
+      "Brazil National Football Team",
+      "Danube River Geography",
       "Marie Curie Nobel Prizes",
       "Pierre Curie Scientific Achievements"
     ],
@@ -298,14 +299,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 131.25
+      "latency_ms": 135.38
     }
   },
   {
     "id": "hotpot_20",
     "generated_answer": "Based on the provided context, the answer is Greece.",
     "retrieved_context_titles": [
-      "Gold Chemical Properties",
+      "Moons of Saturn Discovery",
+      "Speed of Sound in Water",
       "1896 Summer Olympics",
       "History of Modern Olympic Games"
     ],
@@ -313,15 +315,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 129.1
+      "latency_ms": 150.56
     }
   },
   {
     "id": "hotpot_21",
     "generated_answer": "Based on the provided context, the answer is Before (Panama Canal opened August 15, 1914, shortly after WWI began in July 1914)..",
     "retrieved_context_titles": [
-      "Christopher Nolan Biography",
-      "University of Oxford Founding",
+      "Airbus A300 Development",
+      "Windows NT Development History",
       "Panama Canal Construction Timeline",
       "World War I Outbreak"
     ],
@@ -329,15 +331,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 120.61
+      "latency_ms": 153.74
     }
   },
   {
     "id": "hotpot_22",
     "generated_answer": "Based on the provided context, the answer is Brave New World.",
     "retrieved_context_titles": [
-      "Apple Inc. History",
-      "Speed of Sound in Air",
+      "Airbus A300 Development",
+      "Leonardo da Vinci Chronology",
       "Brave New World Publication",
       "Nineteen Eighty-Four Background"
     ],
@@ -345,15 +347,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 143.39
+      "latency_ms": 130.75
     }
   },
   {
     "id": "hotpot_23",
     "generated_answer": "Based on the provided context, the answer is Africa.",
     "retrieved_context_titles": [
-      "Windows NT Development History",
-      "Wright Brothers First Flight",
+      "Human Genome Project Completion",
+      "Hubble Space Telescope Launch",
       "Geography of Africa",
       "Geography of North America"
     ],
@@ -361,15 +363,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 121.89
+      "latency_ms": 141.76
     }
   },
   {
     "id": "hotpot_24",
     "generated_answer": "Based on the provided context, the answer is After.",
     "retrieved_context_titles": [
-      "13th Century English History",
-      "Rhine River Course",
+      "Albert Einstein Nobel Prize",
+      "Presidency of Richard Nixon",
       "Principia Mathematica Publication",
       "Galileo Galilei Biography"
     ],
@@ -377,15 +379,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 128.7
+      "latency_ms": 137.31
     }
   },
   {
     "id": "hotpot_25",
     "generated_answer": "Based on the provided context, the answer is Python.",
     "retrieved_context_titles": [
-      "Speed of Sound in Water",
-      "Apollo 11 Mission Overview",
+      "Microsoft Origins",
+      "Valley of the Kings Geography",
       "History of Python",
       "History of Java"
     ],
@@ -393,15 +395,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 122.24
+      "latency_ms": 145.8
     }
   },
   {
     "id": "hotpot_26",
     "generated_answer": "Based on the provided context, the answer is Yes, sound travels significantly faster in water than in air..",
     "retrieved_context_titles": [
-      "Albert Einstein Nobel Prize",
-      "James Webb Space Telescope Launch",
+      "13th Century English History",
+      "Amazon River Facts",
       "Speed of Sound in Water",
       "Speed of Sound in Air"
     ],
@@ -409,31 +411,31 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 140.26
+      "latency_ms": 150.32
     }
   },
   {
     "id": "hotpot_27",
     "generated_answer": "Based on the provided context, the answer is Franklin D. Roosevelt.",
     "retrieved_context_titles": [
-      "History of Modern Olympic Games",
-      "K2 Geography",
+      "Principia Mathematica Publication",
+      "1896 Summer Olympics",
       "US Entry into WWII",
       "Presidency of Franklin D. Roosevelt"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 1,
-      "latency_ms": 125.2
+      "groundedness": 0,
+      "latency_ms": 141.19
     }
   },
   {
     "id": "hotpot_28",
     "generated_answer": "Based on the provided context, the answer is Vincent van Gogh.",
     "retrieved_context_titles": [
-      "Academy Award for Best International Feature Film",
-      "Julius Caesar Timeline",
+      "Brazil National Football Team",
+      "Statue of Liberty Dedication",
       "The Starry Night Artwork",
       "Vincent van Gogh Paintings"
     ],
@@ -441,15 +443,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 114.0
+      "latency_ms": 137.68
     }
   },
   {
     "id": "hotpot_29",
     "generated_answer": "Based on the provided context, the answer is Before.",
     "retrieved_context_titles": [
-      "K2 Geography",
-      "James Webb Space Telescope Launch",
+      "1896 Summer Olympics",
+      "Apple Inc. History",
       "Chernobyl Disaster Date",
       "Fall of the Berlin Wall Timeline"
     ],
@@ -457,31 +459,31 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 131.13
+      "latency_ms": 145.34
     }
   },
   {
     "id": "hotpot_30",
     "generated_answer": "Based on the provided context, the answer is The brain.",
     "retrieved_context_titles": [
-      "World War I Outbreak",
-      "Wright Brothers First Flight",
+      "Leonardo da Vinci Chronology",
+      "Economic History of Great Britain",
       "Human Brain Energy Consumption",
       "Liver Metabolic Functions"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
-      "groundedness": 0,
-      "latency_ms": 123.01
+      "groundedness": 1,
+      "latency_ms": 136.49
     }
   },
   {
     "id": "hotpot_31",
     "generated_answer": "Based on the provided context, the answer is 13th century (1215)..",
     "retrieved_context_titles": [
-      "Statue of Liberty Dedication",
-      "US Entry into WWII",
+      "Gold Chemical Properties",
+      "Brave New World Publication",
       "Magna Carta Signing",
       "13th Century English History"
     ],
@@ -489,15 +491,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 137.54
+      "latency_ms": 130.04
     }
   },
   {
     "id": "hotpot_32",
     "generated_answer": "Based on the provided context, the answer is Saturn.",
     "retrieved_context_titles": [
-      "1896 Summer Olympics",
-      "Indian Ocean Physical Characteristics",
+      "Magna Carta Signing",
+      "Quentin Tarantino Biography",
       "Moons of Saturn Discovery",
       "Moons of Jupiter Astronomy"
     ],
@@ -505,15 +507,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 123.19
+      "latency_ms": 142.2
     }
   },
   {
     "id": "hotpot_33",
     "generated_answer": "Based on the provided context, the answer is Before.",
     "retrieved_context_titles": [
-      "Demographics of Tokyo",
-      "1930 FIFA World Cup",
+      "William Shakespeare Works",
+      "Fall of the Berlin Wall Timeline",
       "On the Origin of Species Publication",
       "Gregor Mendel Genetics Experiments"
     ],
@@ -521,15 +523,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 126.06
+      "latency_ms": 138.27
     }
   },
   {
     "id": "hotpot_34",
     "generated_answer": "Based on the provided context, the answer is Montevideo.",
     "retrieved_context_titles": [
-      "Christopher Nolan Biography",
-      "Principia Mathematica Publication",
+      "Proton Physical Properties",
+      "Aluminum Material Density",
       "1930 FIFA World Cup",
       "Montevideo Sports History"
     ],
@@ -537,15 +539,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 122.43
+      "latency_ms": 156.72
     }
   },
   {
     "id": "hotpot_35",
     "generated_answer": "Based on the provided context, the answer is Yes, Titanium is denser than Aluminum..",
     "retrieved_context_titles": [
-      "Panama Canal Construction Timeline",
-      "Boeing 747 History",
+      "Eiffel Tower Construction",
+      "Microsoft Origins",
       "Titanium Physical Properties",
       "Aluminum Material Density"
     ],
@@ -553,15 +555,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 130.27
+      "latency_ms": 154.19
     }
   },
   {
     "id": "hotpot_36",
     "generated_answer": "Based on the provided context, the answer is Danube River.",
     "retrieved_context_titles": [
-      "Valley of the Kings Geography",
-      "Demographics of Tokyo",
+      "Helium Physical Properties",
+      "Apple Inc. History",
       "Danube River Geography",
       "Rhine River Course"
     ],
@@ -569,15 +571,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 141.25
+      "latency_ms": 132.11
     }
   },
   {
     "id": "hotpot_37",
     "generated_answer": "Based on the provided context, the answer is Shah Jahan.",
     "retrieved_context_titles": [
-      "Harvard University History",
-      "Germany National Football Team",
+      "Hubble Space Telescope Launch",
+      "Academy Award for Best International Feature Film",
       "Taj Mahal Construction History",
       "Reign of Shah Jahan"
     ],
@@ -585,15 +587,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 140.84
+      "latency_ms": 120.78
     }
   },
   {
     "id": "hotpot_38",
     "generated_answer": "Based on the provided context, the answer is Great Britain.",
     "retrieved_context_titles": [
-      "13th Century English History",
-      "Helium Physical Properties",
+      "Albert Einstein Nobel Prize",
+      "Brave New World Publication",
       "Industrial Revolution Origins",
       "Economic History of Great Britain"
     ],
@@ -601,15 +603,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 113.89
+      "latency_ms": 130.01
     }
   },
   {
     "id": "hotpot_39",
     "generated_answer": "Based on the provided context, the answer is Helium.",
     "retrieved_context_titles": [
+      "World War I Outbreak",
       "Galileo Galilei Biography",
-      "Taj Mahal Construction History",
       "Helium Physical Properties",
       "Mercury Chemical Elements"
     ],
@@ -617,15 +619,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 119.88
+      "latency_ms": 132.86
     }
   },
   {
     "id": "hotpot_40",
     "generated_answer": "Based on the provided context, the answer is Before.",
     "retrieved_context_titles": [
-      "Economic History of Great Britain",
-      "Speed of Sound in Water",
+      "Boeing 747 History",
+      "Niels Bohr Physics Career",
       "Mona Lisa Composition Date",
       "Leonardo da Vinci Chronology"
     ],
@@ -633,15 +635,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 126.61
+      "latency_ms": 142.9
     }
   },
   {
     "id": "hotpot_41",
     "generated_answer": "Based on the provided context, the answer is The Atlantic Ocean.",
     "retrieved_context_titles": [
-      "Leonardo da Vinci Chronology",
-      "Presidency of Richard Nixon",
+      "Lake Superior Physical Characteristics",
+      "Statue of Liberty Dedication",
       "Geography of the Atlantic Ocean",
       "Indian Ocean Physical Characteristics"
     ],
@@ -649,30 +651,31 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 136.64
+      "latency_ms": 122.34
     }
   },
   {
     "id": "hotpot_42",
     "generated_answer": "Based on the provided context, the answer is Before.",
     "retrieved_context_titles": [
+      "Chernobyl Disaster Date",
+      "Silver Chemical Properties",
       "Wright Brothers First Flight",
-      "1930 FIFA World Cup",
       "Ford Model T Production History"
     ],
     "metrics": {
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 114.47
+      "latency_ms": 137.61
     }
   },
   {
     "id": "hotpot_43",
     "generated_answer": "Based on the provided context, the answer is Italy.",
     "retrieved_context_titles": [
-      "Industrial Revolution Origins",
-      "Titanium Physical Properties",
+      "Vincent van Gogh Paintings",
+      "13th Century English History",
       "Academy Award for Best International Feature Film",
       "Cinema of Italy History"
     ],
@@ -680,15 +683,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 127.3
+      "latency_ms": 134.31
     }
   },
   {
     "id": "hotpot_44",
     "generated_answer": "Based on the provided context, the answer is 21st century (April 2003).",
     "retrieved_context_titles": [
-      "Statue of Liberty Dedication",
-      "Principia Mathematica Publication",
+      "Wright Brothers First Flight",
+      "Christopher Nolan Biography",
       "Human Genome Project Completion",
       "Genomics History Timeline"
     ],
@@ -696,15 +699,15 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 1,
-      "latency_ms": 138.15
+      "latency_ms": 152.58
     }
   },
   {
     "id": "hotpot_45",
     "generated_answer": "Based on the provided context, the answer is A Proton.",
     "retrieved_context_titles": [
-      "K2 Geography",
-      "Panama Canal Construction Timeline",
+      "1930 FIFA World Cup",
+      "Hubble Space Telescope Launch",
       "Proton Physical Properties",
       "Electron Mass Measurement"
     ],
@@ -712,7 +715,7 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 134.34
+      "latency_ms": 142.04
     }
   }
 ]

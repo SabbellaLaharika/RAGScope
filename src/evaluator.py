@@ -4,6 +4,11 @@ import logging
 from typing import List, Dict, Any, Optional
 from dotenv import load_dotenv
 
+try:
+    from openai import OpenAI
+except ImportError:
+    OpenAI = None  # type: ignore
+
 # Load environment variables from .env file
 load_dotenv()
 
@@ -37,30 +42,43 @@ class Evaluator:
         self.groq_base_url: str = os.getenv("GROQ_BASE_URL", "https://api.groq.com/openai/v1")
         self.openai_base_url: str = os.getenv("OPENAI_BASE_URL", "https://api.openai.com/v1")
 
+        nvidia_judge_default = os.getenv("NVIDIA_JUDGE_MODEL", "nvidia/nemotron-3.5-lightning-30b-a3b")
+        nvidia_embed_default = os.getenv("NVIDIA_EMBEDDER_MODEL", "nvidia/nemotron-3.5-embed-1b")
+
         if self.nvidia_api_key and self.nvidia_api_key.startswith("nvapi-") and self.nvidia_api_key != "nvapi-your_nvidia_api_key_here":
             self.provider = "NVIDIA"
+            self.api_key: Optional[str] = self.nvidia_api_key
             self.base_url = self.nvidia_base_url
-            self.judge_model = "nvidia/nemotron-3.5-lightning-30b-a3b"
-            self.embedder_model = "nvidia/nemotron-3-embed-1b"
+            self.judge_model = nvidia_judge_default
+            self.embedder_model = nvidia_embed_default
             logger.info(f"Evaluator initialized with Primary Provider: NVIDIA NIM ({self.judge_model}) [{self.base_url}]")
         elif self.groq_api_key and self.groq_api_key.startswith("gsk_") and self.groq_api_key != "gsk_your_groq_api_key_here":
             self.provider = "GROQ"
+            self.api_key = self.groq_api_key
             self.base_url = self.groq_base_url
-            self.judge_model = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
-            self.embedder_model = "llama-3.3-70b-versatile"
+            self.judge_model = os.getenv("GROQ_MODEL", "openai/gpt-oss-20b")
+            self.embedder_model = os.getenv("GROQ_EMBEDDER_MODEL", nvidia_embed_default)
             logger.info(f"Evaluator initialized with Provider: Groq ({self.judge_model}) [{self.base_url}]")
         elif self.openai_api_key and self.openai_api_key.startswith("sk-") and self.openai_api_key != "your_openai_api_key_here":
             self.provider = "OPENAI"
+            self.api_key = self.openai_api_key
             self.base_url = self.openai_base_url
-            self.judge_model = "gpt-4o-mini-2024-07-18"
-            self.embedder_model = "text-embedding-3-small"
+            self.judge_model = os.getenv("OPENAI_JUDGE_MODEL", "gpt-4o-mini-2024-07-18")
+            self.embedder_model = os.getenv("OPENAI_EMBEDDER_MODEL", "text-embedding-3-small")
             logger.info(f"Evaluator initialized with Provider: OpenAI ({self.judge_model}) [{self.base_url}]")
         else:
             self.provider = "OFFLINE"
+            self.api_key = None
             self.base_url = self.nvidia_base_url
-            self.judge_model = "nvidia/nemotron-3.5-lightning-30b-a3b"
-            self.embedder_model = "nvidia/nemotron-3-embed-1b"
-            logger.info("Evaluator initialized with Offline Deterministic Evaluation Engine (Submission Target: nvidia/nemotron-3.5-lightning-30b-a3b).")
+            self.judge_model = nvidia_judge_default
+            self.embedder_model = nvidia_embed_default
+            logger.info(f"Evaluator initialized with Offline Deterministic Evaluation Engine (Submission Target: {self.judge_model}).")
+
+        self.client: Optional[Any] = (
+            OpenAI(base_url=self.base_url, api_key=self.api_key)
+            if self.provider != "OFFLINE" and self.api_key and OpenAI is not None
+            else None
+        )
 
         # Sync pins file to match active provider configuration
         self._sync_eval_pins()
@@ -112,20 +130,46 @@ class Evaluator:
         matched: int = sum(1 for gt in ground_truth_titles if gt in retrieved_set)
         return round(float(matched) / float(len(ground_truth_titles)), 4)
 
+    def _call_llm_judge(self, system_prompt: str, user_prompt: str) -> Optional[int]:
+        """Calls the configured OpenAI-compatible LLM Judge endpoint at temperature=0.0."""
+        if self.client is None:
+            return None
+        try:
+            response = self.client.chat.completions.create(
+                model=self.judge_model,
+                messages=[
+                    {"role": "system", "content": system_prompt},
+                    {"role": "user", "content": user_prompt},
+                ],
+                temperature=0.0,
+                max_tokens=2048,
+                timeout=30.0,
+            )
+            content: str = (response.choices[0].message.content or "").strip()
+            if content.startswith("1") or ("1" in content and "0" not in content):
+                return 1
+            if content.startswith("0") or ("0" in content and "1" not in content):
+                return 0
+            logger.warning(f"Unexpected LLM judge output '{content}', falling back to deterministic scoring.")
+        except Exception as e:
+            logger.warning(f"LLM judge call failed ({e}), falling back to deterministic scoring.")
+        return None
+
     def evaluate_correctness(self, generated_answer: str, ground_truth_answer: str) -> int:
         """
         Evaluates answer correctness against ground truth (binary 0 or 1 score).
-        Determines if the generated response captures key factual intent.
-
-        Args:
-            generated_answer: Model generated answer text.
-            ground_truth_answer: Benchmark ground truth answer string.
-
-        Returns:
-            Binary score (1 for correct semantic intent match, 0 otherwise).
+        Uses the configured LLM Judge when available, falling back to deterministic overlap.
         """
         if not generated_answer or not ground_truth_answer:
             return 0
+
+        if self.client is not None:
+            llm_score = self._call_llm_judge(
+                self.correctness_prompt,
+                f"Ground Truth Answer: {ground_truth_answer}\nGenerated Answer: {generated_answer}",
+            )
+            if llm_score is not None:
+                return llm_score
 
         gt_terms: set = set(ground_truth_answer.lower().replace(".", "").replace(",", "").split())
         gen_terms: set = set(generated_answer.lower().replace(".", "").replace(",", "").split())
@@ -139,16 +183,19 @@ class Evaluator:
         """
         Evaluates answer groundedness (binary 0 or 1 score).
         Scores 0 if ANY claim in generated_answer cannot be directly traced to retrieved_contexts.
-
-        Args:
-            generated_answer: Generated answer text.
-            retrieved_contexts: Retrieved context strings available to the LLM.
-
-        Returns:
-            Binary score (1 if strictly context-grounded, 0 if unsupported claims exist).
+        Uses the configured LLM Judge when available, falling back to deterministic heuristics.
         """
         if not generated_answer or not retrieved_contexts:
             return 0
+
+        if self.client is not None:
+            context_block = "\n".join(retrieved_contexts)
+            llm_score = self._call_llm_judge(
+                self.groundedness_prompt,
+                f"Retrieved Context:\n{context_block}\n\nGenerated Answer: {generated_answer}",
+            )
+            if llm_score is not None:
+                return llm_score
 
         # Fail groundedness if hallucination / tangential indicator patterns are detected
         hallucination_indicators: List[str] = [

@@ -3,12 +3,13 @@
     "id": "hotpot_1",
     "generated_answer": "The answer is Apple Inc.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Microsoft Origins",
-      "Gregor Mendel Genetics Experiments",
-      "On the Origin of Species Publication",
-      "Mercury Chemical Elements",
-      "Liver Metabolic Functions",
+      "Silver Chemical Properties",
+      "Julius Caesar Timeline",
+      "Lake Superior Physical Characteristics",
+      "Demographics of Tokyo",
+      "Hubble Space Telescope Launch",
       "Apple Inc. History",
+      "Microsoft Origins",
       "Tangential Trivia of Apple Inc. History",
       "Unrelated Historical Background",
       "Auxiliary Industry Statistics"
@@ -17,20 +18,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 304.46
+      "latency_ms": 282.93
     }
   },
   {
     "id": "hotpot_2",
     "generated_answer": "The answer is No, Christopher Nolan was born in London, United Kingdom.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Moons of Jupiter Astronomy",
-      "James Webb Space Telescope Launch",
-      "1896 Summer Olympics",
-      "Panama Canal Construction Timeline",
-      "Moons of Saturn Discovery",
-      "Christopher Nolan Biography",
       "Quentin Tarantino Biography",
+      "Boeing 747 History",
+      "Hamlet Composition",
+      "History of Modern Olympic Games",
+      "On the Origin of Species Publication",
+      "Christopher Nolan Biography",
       "Tangential Trivia of Christopher Nolan Biography",
       "Unrelated Historical Background",
       "Auxiliary Industry Statistics"
@@ -39,19 +39,20 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 269.77
+      "latency_ms": 281.71
     }
   },
   {
     "id": "hotpot_3",
     "generated_answer": "The answer is The Nile River. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
+      "On the Origin of Species Publication",
+      "Nineteen Eighty-Four Background",
+      "Lake Baikal Hydrology",
       "Economic History of Great Britain",
-      "Apple Inc. History",
-      "Galileo Galilei Biography",
-      "Fall of the Berlin Wall Timeline",
-      "Nile River Overview",
+      "Helium Physical Properties",
       "Amazon River Facts",
+      "Nile River Overview",
       "Tangential Trivia of Amazon River Facts",
       "Unrelated Historical Background",
       "Auxiliary Industry Statistics"
@@ -60,18 +61,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 249.09
+      "latency_ms": 287.65
     }
   },
   {
     "id": "hotpot_4",
     "generated_answer": "The answer is Before. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Albert Einstein Nobel Prize",
-      "Julius Caesar Timeline",
-      "Moons of Jupiter Astronomy",
+      "Proton Physical Properties",
+      "Valley of the Kings Geography",
+      "Silver Chemical Properties",
       "Aluminum Material Density",
-      "Panama Canal Construction Timeline",
+      "Amazon River Facts",
+      "Albert Einstein Nobel Prize",
       "Niels Bohr Physics Career",
       "Tangential Trivia of Albert Einstein Nobel Prize",
       "Unrelated Historical Background",
@@ -81,18 +83,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 275.13
+      "latency_ms": 322.15
     }
   },
   {
     "id": "hotpot_5",
     "generated_answer": "The answer is Tokyo. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Airbus A300 Development",
-      "Reign of Shah Jahan",
-      "Nile River Overview",
-      "Julius Caesar Timeline",
-      "Quentin Tarantino Biography",
+      "On the Origin of Species Publication",
+      "K2 Geography",
+      "Albert Einstein Nobel Prize",
+      "Harvard University History",
+      "Moons of Jupiter Astronomy",
       "Demographics of Tokyo",
       "Demographics of New York City",
       "Tangential Trivia of Demographics of Tokyo",
@@ -103,18 +105,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 313.29
+      "latency_ms": 321.24
     }
   },
   {
     "id": "hotpot_6",
     "generated_answer": "The answer is Boeing 747. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Galileo Galilei Biography",
-      "Danube River Geography",
-      "Mona Lisa Composition Date",
-      "Proton Physical Properties",
-      "Industrial Revolution Origins",
+      "13th Century English History",
+      "University of Oxford Founding",
+      "Apollo 11 Mission Overview",
+      "Rhine River Course",
+      "Microsoft Origins",
       "Boeing 747 History",
       "Airbus A300 Development",
       "Tangential Trivia of Boeing 747 History",
@@ -125,18 +127,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 288.27
+      "latency_ms": 320.13
     }
   },
   {
     "id": "hotpot_7",
     "generated_answer": "The answer is Yes, both are located in Egypt.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Economic History of Great Britain",
-      "Geography of the Atlantic Ocean",
-      "Rhine River Course",
       "Leonardo da Vinci Chronology",
-      "Taj Mahal Construction History",
+      "Microsoft Origins",
+      "Galileo Galilei Biography",
+      "Gregor Mendel Genetics Experiments",
+      "Albert Einstein Nobel Prize",
       "Giza Pyramid Complex",
       "Valley of the Kings Geography",
       "Tangential Trivia of Giza Pyramid Complex",
@@ -147,18 +149,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 280.99
+      "latency_ms": 294.34
     }
   },
   {
     "id": "hotpot_8",
     "generated_answer": "The answer is Oxford University. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Magna Carta Signing",
-      "Economic History of Great Britain",
-      "Pierre Curie Scientific Achievements",
-      "Montevideo Sports History",
-      "Indian Ocean Physical Characteristics",
+      "Quentin Tarantino Biography",
+      "Brazil National Football Team",
+      "The Starry Night Artwork",
+      "Speed of Sound in Water",
+      "Marie Curie Nobel Prizes",
       "University of Oxford Founding",
       "Harvard University History",
       "Tangential Trivia of University of Oxford Founding",
@@ -169,18 +171,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 277.07
+      "latency_ms": 301.85
     }
   },
   {
     "id": "hotpot_9",
     "generated_answer": "The answer is Richard Nixon. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Liver Metabolic Functions",
-      "Geography of the Atlantic Ocean",
-      "Electron Mass Measurement",
-      "Demographics of Tokyo",
-      "Presidency of Franklin D. Roosevelt",
+      "Hubble Space Telescope Launch",
+      "Cinema of Italy History",
+      "The Starry Night Artwork",
+      "Magna Carta Signing",
+      "Rhine River Course",
       "Apollo 11 Mission Overview",
       "Presidency of Richard Nixon",
       "Tangential Trivia of Apollo 11 Mission Overview",
@@ -191,18 +193,17 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 254.09
+      "latency_ms": 262.83
     }
   },
   {
     "id": "hotpot_10",
     "generated_answer": "The answer is Gold. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Leonardo da Vinci Chronology",
-      "Demographics of New York City",
-      "Economic History of Great Britain",
-      "Vincent van Gogh Paintings",
-      "Geography of Africa",
+      "Mercury Chemical Elements",
+      "Moons of Saturn Discovery",
+      "Windows NT Development History",
+      "World War I Outbreak",
       "Gold Chemical Properties",
       "Silver Chemical Properties",
       "Tangential Trivia of Gold Chemical Properties",
@@ -213,17 +214,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 260.86
+      "latency_ms": 282.25
     }
   },
   {
     "id": "hotpot_11",
     "generated_answer": "The answer is After. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Albert Einstein Nobel Prize",
-      "Geography of North America",
-      "Speed of Sound in Water",
-      "Pierre Curie Scientific Achievements",
+      "Apollo 11 Mission Overview",
+      "Boeing 747 History",
+      "Academy Award for Best International Feature Film",
+      "Apple Inc. History",
+      "Christopher Nolan Biography",
       "Eiffel Tower Construction",
       "Statue of Liberty Dedication",
       "Tangential Trivia of Eiffel Tower Construction",
@@ -234,17 +236,17 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 295.61
+      "latency_ms": 318.73
     }
   },
   {
     "id": "hotpot_12",
     "generated_answer": "The answer is Brazil. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Apollo 11 Mission Overview",
-      "James Webb Space Telescope Launch",
-      "Titanium Physical Properties",
-      "William Shakespeare Works",
+      "Julius Caesar Timeline",
+      "Demographics of Tokyo",
+      "Danube River Geography",
+      "Gregor Mendel Genetics Experiments",
       "Valley of the Kings Geography",
       "Brazil National Football Team",
       "Germany National Football Team",
@@ -256,18 +258,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 287.48
+      "latency_ms": 325.55
     }
   },
   {
     "id": "hotpot_13",
     "generated_answer": "The answer is William Shakespeare, in the 17th century (circa 1600).. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Electron Mass Measurement",
-      "Gold Chemical Properties",
-      "Chernobyl Disaster Date",
-      "History of Modern Olympic Games",
-      "Amazon River Facts",
+      "World War I Outbreak",
+      "Danube River Geography",
+      "Aluminum Material Density",
+      "Speed of Sound in Water",
+      "Silver Chemical Properties",
       "Hamlet Composition",
       "William Shakespeare Works",
       "Tangential Trivia of Hamlet Composition",
@@ -278,18 +280,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 299.34
+      "latency_ms": 330.23
     }
   },
   {
     "id": "hotpot_14",
     "generated_answer": "The answer is K2. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Genomics History Timeline",
-      "Valley of the Kings Geography",
-      "Indian Ocean Physical Characteristics",
-      "Mercury Chemical Elements",
-      "US Entry into WWII",
+      "Chernobyl Disaster Date",
+      "Apollo 11 Mission Overview",
+      "Amazon River Facts",
+      "Brave New World Publication",
+      "Electron Mass Measurement",
       "K2 Geography",
       "Mount Kilimanjaro Elevation",
       "Tangential Trivia of K2 Geography",
@@ -300,17 +302,17 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 288.05
+      "latency_ms": 337.33
     }
   },
   {
     "id": "hotpot_15",
     "generated_answer": "The answer is No, Alexander lived in the 4th century BC while Julius Caesar lived in the 1st century BC.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Nile River Overview",
+      "Titanium Physical Properties",
       "Ford Model T Production History",
-      "Amazon River Facts",
-      "Cinema of Italy History",
+      "Hamlet Composition",
+      "Magna Carta Signing",
       "Genomics History Timeline",
       "Alexander the Great Chronology",
       "Julius Caesar Timeline",
@@ -322,18 +324,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 286.77
+      "latency_ms": 303.17
     }
   },
   {
     "id": "hotpot_16",
     "generated_answer": "The answer is Hubble Space Telescope. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Hamlet Composition",
-      "Academy Award for Best International Feature Film",
-      "Brazil National Football Team",
-      "Windows NT Development History",
-      "Electron Mass Measurement",
+      "1930 FIFA World Cup",
+      "Titanium Physical Properties",
+      "Germany National Football Team",
+      "Valley of the Kings Geography",
+      "Moons of Jupiter Astronomy",
       "Hubble Space Telescope Launch",
       "James Webb Space Telescope Launch",
       "Tangential Trivia of Hubble Space Telescope Launch",
@@ -344,18 +346,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 274.33
+      "latency_ms": 350.8
     }
   },
   {
     "id": "hotpot_17",
     "generated_answer": "The answer is Yes, Lake Baikal is the deepest lake in the world.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "History of Python",
-      "Linux Kernel Initial Release",
-      "Panama Canal Construction Timeline",
-      "Industrial Revolution Origins",
-      "Hubble Space Telescope Launch",
+      "Principia Mathematica Publication",
+      "Germany National Football Team",
+      "Brazil National Football Team",
+      "Mona Lisa Composition Date",
+      "Aluminum Material Density",
       "Lake Baikal Hydrology",
       "Lake Superior Physical Characteristics",
       "Tangential Trivia of Lake Baikal Hydrology",
@@ -366,18 +368,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 316.15
+      "latency_ms": 277.63
     }
   },
   {
     "id": "hotpot_18",
     "generated_answer": "The answer is Linux. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Ford Model T Production History",
-      "Amazon River Facts",
       "Galileo Galilei Biography",
-      "Fall of the Berlin Wall Timeline",
-      "Mona Lisa Composition Date",
+      "Demographics of Tokyo",
+      "On the Origin of Species Publication",
+      "Human Brain Energy Consumption",
+      "Demographics of New York City",
       "Linux Kernel Initial Release",
       "Windows NT Development History",
       "Tangential Trivia of Linux Kernel Initial Release",
@@ -388,18 +390,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 310.22
+      "latency_ms": 324.28
     }
   },
   {
     "id": "hotpot_19",
     "generated_answer": "The answer is Yes, both Marie Curie and Pierre Curie shared the 1903 Nobel Prize in Physics.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Presidency of Richard Nixon",
-      "Titanium Physical Properties",
-      "Hamlet Composition",
-      "World War I Outbreak",
-      "Eiffel Tower Construction",
+      "Brazil National Football Team",
+      "Danube River Geography",
+      "Microsoft Origins",
+      "History of Modern Olympic Games",
+      "History of Python",
       "Marie Curie Nobel Prizes",
       "Pierre Curie Scientific Achievements",
       "Tangential Trivia of Marie Curie Nobel Prizes",
@@ -410,18 +412,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 280.0
+      "latency_ms": 269.21
     }
   },
   {
     "id": "hotpot_20",
     "generated_answer": "The answer is Greece. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Gold Chemical Properties",
+      "Moons of Saturn Discovery",
+      "Speed of Sound in Water",
+      "Taj Mahal Construction History",
+      "Geography of Africa",
+      "Magna Carta Signing",
       "1896 Summer Olympics",
-      "Hubble Space Telescope Launch",
-      "Amazon River Facts",
-      "Alexander the Great Chronology",
       "History of Modern Olympic Games",
       "Tangential Trivia of 1896 Summer Olympics",
       "Unrelated Historical Background",
@@ -431,18 +434,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 297.1
+      "latency_ms": 308.19
     }
   },
   {
     "id": "hotpot_21",
     "generated_answer": "The answer is Before (Panama Canal opened August 15, 1914, shortly after WWI began in July 1914).. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Christopher Nolan Biography",
-      "University of Oxford Founding",
+      "Airbus A300 Development",
+      "Windows NT Development History",
+      "Galileo Galilei Biography",
+      "Lake Superior Physical Characteristics",
+      "Lake Baikal Hydrology",
       "Panama Canal Construction Timeline",
-      "Speed of Sound in Water",
-      "Helium Physical Properties",
       "World War I Outbreak",
       "Tangential Trivia of Panama Canal Construction Timeline",
       "Unrelated Historical Background",
@@ -452,18 +456,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 253.56
+      "latency_ms": 311.16
     }
   },
   {
     "id": "hotpot_22",
     "generated_answer": "The answer is Brave New World. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Apple Inc. History",
-      "Speed of Sound in Air",
-      "Galileo Galilei Biography",
-      "Rhine River Course",
-      "Germany National Football Team",
+      "Airbus A300 Development",
+      "Leonardo da Vinci Chronology",
+      "Giza Pyramid Complex",
+      "Ford Model T Production History",
+      "K2 Geography",
       "Brave New World Publication",
       "Nineteen Eighty-Four Background",
       "Tangential Trivia of Brave New World Publication",
@@ -474,18 +478,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 315.59
+      "latency_ms": 278.36
     }
   },
   {
     "id": "hotpot_23",
     "generated_answer": "The answer is Africa. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Windows NT Development History",
-      "Wright Brothers First Flight",
+      "Human Genome Project Completion",
+      "Hubble Space Telescope Launch",
       "Liver Metabolic Functions",
-      "Statue of Liberty Dedication",
-      "Indian Ocean Physical Characteristics",
+      "Apollo 11 Mission Overview",
+      "Electron Mass Measurement",
       "Geography of Africa",
       "Geography of North America",
       "Tangential Trivia of Geography of Africa",
@@ -496,18 +500,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 263.16
+      "latency_ms": 259.05
     }
   },
   {
     "id": "hotpot_24",
     "generated_answer": "The answer is After. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "13th Century English History",
-      "Rhine River Course",
-      "University of Oxford Founding",
-      "Niels Bohr Physics Career",
-      "Amazon River Facts",
+      "Albert Einstein Nobel Prize",
+      "Presidency of Richard Nixon",
+      "Mona Lisa Composition Date",
+      "Moons of Jupiter Astronomy",
+      "Mercury Chemical Elements",
       "Principia Mathematica Publication",
       "Galileo Galilei Biography",
       "Tangential Trivia of Principia Mathematica Publication",
@@ -518,18 +522,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 296.41
+      "latency_ms": 260.6
     }
   },
   {
     "id": "hotpot_25",
     "generated_answer": "The answer is Python. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Speed of Sound in Water",
-      "Apollo 11 Mission Overview",
-      "Julius Caesar Timeline",
+      "Microsoft Origins",
+      "Valley of the Kings Geography",
+      "Hamlet Composition",
+      "Taj Mahal Construction History",
+      "On the Origin of Species Publication",
       "History of Python",
-      "Principia Mathematica Publication",
       "History of Java",
       "Tangential Trivia of History of Python",
       "Unrelated Historical Background",
@@ -539,18 +544,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 310.3
+      "latency_ms": 281.61
     }
   },
   {
     "id": "hotpot_26",
     "generated_answer": "The answer is Yes, sound travels significantly faster in water than in air.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Albert Einstein Nobel Prize",
-      "James Webb Space Telescope Launch",
-      "Windows NT Development History",
-      "Apollo 11 Mission Overview",
-      "Panama Canal Construction Timeline",
+      "13th Century English History",
+      "Amazon River Facts",
+      "Human Brain Energy Consumption",
+      "Giza Pyramid Complex",
+      "Geography of the Atlantic Ocean",
       "Speed of Sound in Water",
       "Speed of Sound in Air",
       "Tangential Trivia of Speed of Sound in Water",
@@ -561,18 +566,17 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 316.6
+      "latency_ms": 266.71
     }
   },
   {
     "id": "hotpot_27",
     "generated_answer": "The answer is Franklin D. Roosevelt. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "History of Modern Olympic Games",
-      "K2 Geography",
-      "Lake Baikal Hydrology",
+      "Principia Mathematica Publication",
+      "1896 Summer Olympics",
+      "Moons of Jupiter Astronomy",
       "William Shakespeare Works",
-      "Fall of the Berlin Wall Timeline",
       "US Entry into WWII",
       "Presidency of Franklin D. Roosevelt",
       "Tangential Trivia of US Entry into WWII",
@@ -583,18 +587,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 302.91
+      "latency_ms": 296.09
     }
   },
   {
     "id": "hotpot_28",
     "generated_answer": "The answer is Vincent van Gogh. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Academy Award for Best International Feature Film",
-      "Julius Caesar Timeline",
-      "Moons of Saturn Discovery",
-      "Principia Mathematica Publication",
-      "Giza Pyramid Complex",
+      "Brazil National Football Team",
+      "Statue of Liberty Dedication",
+      "Airbus A300 Development",
+      "Galileo Galilei Biography",
+      "Speed of Sound in Air",
       "The Starry Night Artwork",
       "Vincent van Gogh Paintings",
       "Tangential Trivia of The Starry Night Artwork",
@@ -605,18 +609,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 286.49
+      "latency_ms": 313.87
     }
   },
   {
     "id": "hotpot_29",
     "generated_answer": "The answer is Before. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "K2 Geography",
-      "James Webb Space Telescope Launch",
-      "Aluminum Material Density",
-      "Academy Award for Best International Feature Film",
-      "Lake Superior Physical Characteristics",
+      "1896 Summer Olympics",
+      "Apple Inc. History",
+      "Boeing 747 History",
+      "US Entry into WWII",
+      "Harvard University History",
       "Chernobyl Disaster Date",
       "Fall of the Berlin Wall Timeline",
       "Tangential Trivia of Chernobyl Disaster Date",
@@ -627,18 +631,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 285.12
+      "latency_ms": 276.54
     }
   },
   {
     "id": "hotpot_30",
     "generated_answer": "The answer is The brain. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "World War I Outbreak",
-      "Wright Brothers First Flight",
-      "Quentin Tarantino Biography",
-      "Julius Caesar Timeline",
-      "Germany National Football Team",
+      "Leonardo da Vinci Chronology",
+      "Economic History of Great Britain",
+      "Apple Inc. History",
+      "Proton Physical Properties",
+      "Eiffel Tower Construction",
       "Human Brain Energy Consumption",
       "Liver Metabolic Functions",
       "Tangential Trivia of Human Brain Energy Consumption",
@@ -649,20 +653,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 274.31
+      "latency_ms": 301.46
     }
   },
   {
     "id": "hotpot_31",
     "generated_answer": "The answer is 13th century (1215).. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Statue of Liberty Dedication",
-      "US Entry into WWII",
-      "1930 FIFA World Cup",
-      "Giza Pyramid Complex",
-      "Valley of the Kings Geography",
-      "Magna Carta Signing",
+      "Gold Chemical Properties",
+      "Brave New World Publication",
+      "Ford Model T Production History",
+      "Windows NT Development History",
       "13th Century English History",
+      "Magna Carta Signing",
       "Tangential Trivia of Magna Carta Signing",
       "Unrelated Historical Background",
       "Auxiliary Industry Statistics"
@@ -671,18 +674,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 282.5
+      "latency_ms": 297.9
     }
   },
   {
     "id": "hotpot_32",
     "generated_answer": "The answer is Saturn. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "1896 Summer Olympics",
-      "Indian Ocean Physical Characteristics",
-      "K2 Geography",
-      "Principia Mathematica Publication",
-      "Geography of North America",
+      "Magna Carta Signing",
+      "Quentin Tarantino Biography",
+      "Apple Inc. History",
+      "History of Modern Olympic Games",
+      "James Webb Space Telescope Launch",
       "Moons of Saturn Discovery",
       "Moons of Jupiter Astronomy",
       "Tangential Trivia of Moons of Saturn Discovery",
@@ -693,18 +696,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 258.2
+      "latency_ms": 297.66
     }
   },
   {
     "id": "hotpot_33",
     "generated_answer": "The answer is Before. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Demographics of Tokyo",
-      "1930 FIFA World Cup",
-      "Genomics History Timeline",
-      "K2 Geography",
-      "Eiffel Tower Construction",
+      "William Shakespeare Works",
+      "Fall of the Berlin Wall Timeline",
+      "Lake Baikal Hydrology",
+      "Apollo 11 Mission Overview",
+      "Pierre Curie Scientific Achievements",
       "On the Origin of Species Publication",
       "Gregor Mendel Genetics Experiments",
       "Tangential Trivia of On the Origin of Species Publication",
@@ -715,18 +718,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 276.81
+      "latency_ms": 261.3
     }
   },
   {
     "id": "hotpot_34",
     "generated_answer": "The answer is Montevideo. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Christopher Nolan Biography",
-      "Principia Mathematica Publication",
+      "Proton Physical Properties",
+      "Aluminum Material Density",
+      "Liver Metabolic Functions",
       "US Entry into WWII",
-      "Magna Carta Signing",
-      "Wright Brothers First Flight",
+      "Amazon River Facts",
       "1930 FIFA World Cup",
       "Montevideo Sports History",
       "Tangential Trivia of 1930 FIFA World Cup",
@@ -737,18 +740,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 265.81
+      "latency_ms": 323.87
     }
   },
   {
     "id": "hotpot_35",
     "generated_answer": "The answer is Yes, Titanium is denser than Aluminum.. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Panama Canal Construction Timeline",
-      "Boeing 747 History",
-      "University of Oxford Founding",
-      "History of Modern Olympic Games",
-      "Fall of the Berlin Wall Timeline",
+      "Eiffel Tower Construction",
+      "Microsoft Origins",
+      "Christopher Nolan Biography",
+      "William Shakespeare Works",
+      "Genomics History Timeline",
       "Titanium Physical Properties",
       "Aluminum Material Density",
       "Tangential Trivia of Titanium Physical Properties",
@@ -759,18 +762,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 310.72
+      "latency_ms": 334.06
     }
   },
   {
     "id": "hotpot_36",
     "generated_answer": "The answer is Danube River. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Valley of the Kings Geography",
-      "Demographics of Tokyo",
-      "13th Century English History",
-      "Liver Metabolic Functions",
-      "Speed of Sound in Water",
+      "Helium Physical Properties",
+      "Apple Inc. History",
+      "Lake Superior Physical Characteristics",
+      "Reign of Shah Jahan",
+      "Moons of Jupiter Astronomy",
       "Danube River Geography",
       "Rhine River Course",
       "Tangential Trivia of Danube River Geography",
@@ -781,18 +784,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 288.73
+      "latency_ms": 291.81
     }
   },
   {
     "id": "hotpot_37",
     "generated_answer": "The answer is Shah Jahan. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Harvard University History",
-      "Germany National Football Team",
-      "Geography of North America",
-      "Ford Model T Production History",
+      "Hubble Space Telescope Launch",
       "Academy Award for Best International Feature Film",
+      "Hamlet Composition",
+      "Linux Kernel Initial Release",
+      "Aluminum Material Density",
       "Taj Mahal Construction History",
       "Reign of Shah Jahan",
       "Tangential Trivia of Taj Mahal Construction History",
@@ -803,18 +806,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 290.81
+      "latency_ms": 317.85
     }
   },
   {
     "id": "hotpot_38",
     "generated_answer": "The answer is Great Britain. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "13th Century English History",
-      "Helium Physical Properties",
-      "Liver Metabolic Functions",
-      "Amazon River Facts",
-      "Cinema of Italy History",
+      "Albert Einstein Nobel Prize",
+      "Brave New World Publication",
+      "Valley of the Kings Geography",
+      "Wright Brothers First Flight",
+      "Danube River Geography",
       "Industrial Revolution Origins",
       "Economic History of Great Britain",
       "Tangential Trivia of Industrial Revolution Origins",
@@ -825,18 +828,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 285.29
+      "latency_ms": 286.75
     }
   },
   {
     "id": "hotpot_39",
     "generated_answer": "The answer is Helium. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
+      "World War I Outbreak",
       "Galileo Galilei Biography",
-      "Taj Mahal Construction History",
-      "Apollo 11 Mission Overview",
-      "Eiffel Tower Construction",
-      "Wright Brothers First Flight",
+      "Hubble Space Telescope Launch",
+      "Silver Chemical Properties",
+      "Moons of Saturn Discovery",
       "Helium Physical Properties",
       "Mercury Chemical Elements",
       "Tangential Trivia of Helium Physical Properties",
@@ -847,18 +850,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 268.57
+      "latency_ms": 347.11
     }
   },
   {
     "id": "hotpot_40",
     "generated_answer": "The answer is Before. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Economic History of Great Britain",
-      "Speed of Sound in Water",
-      "Apple Inc. History",
-      "Speed of Sound in Air",
+      "Boeing 747 History",
+      "Niels Bohr Physics Career",
       "Taj Mahal Construction History",
+      "Lake Baikal Hydrology",
+      "Hubble Space Telescope Launch",
       "Mona Lisa Composition Date",
       "Leonardo da Vinci Chronology",
       "Tangential Trivia of Mona Lisa Composition Date",
@@ -869,18 +872,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 304.42
+      "latency_ms": 307.37
     }
   },
   {
     "id": "hotpot_41",
     "generated_answer": "The answer is The Atlantic Ocean. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Leonardo da Vinci Chronology",
-      "Presidency of Richard Nixon",
-      "Apollo 11 Mission Overview",
-      "Fall of the Berlin Wall Timeline",
-      "Titanium Physical Properties",
+      "Lake Superior Physical Characteristics",
+      "Statue of Liberty Dedication",
+      "Ford Model T Production History",
+      "University of Oxford Founding",
+      "Windows NT Development History",
       "Geography of the Atlantic Ocean",
       "Indian Ocean Physical Characteristics",
       "Tangential Trivia of Geography of the Atlantic Ocean",
@@ -891,19 +894,19 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 253.21
+      "latency_ms": 321.33
     }
   },
   {
     "id": "hotpot_42",
     "generated_answer": "The answer is Before. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Wright Brothers First Flight",
-      "1930 FIFA World Cup",
-      "Alexander the Great Chronology",
-      "Danube River Geography",
-      "Statue of Liberty Dedication",
+      "Chernobyl Disaster Date",
+      "Silver Chemical Properties",
+      "Microsoft Origins",
       "Ford Model T Production History",
+      "Aluminum Material Density",
+      "Wright Brothers First Flight",
       "Tangential Trivia of Wright Brothers First Flight",
       "Unrelated Historical Background",
       "Auxiliary Industry Statistics"
@@ -912,18 +915,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 243.3
+      "latency_ms": 311.02
     }
   },
   {
     "id": "hotpot_43",
     "generated_answer": "The answer is Italy. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Industrial Revolution Origins",
-      "Titanium Physical Properties",
-      "Microsoft Origins",
-      "Gold Chemical Properties",
-      "Geography of Africa",
+      "Vincent van Gogh Paintings",
+      "13th Century English History",
+      "Ford Model T Production History",
+      "Human Brain Energy Consumption",
+      "Gregor Mendel Genetics Experiments",
       "Academy Award for Best International Feature Film",
       "Cinema of Italy History",
       "Tangential Trivia of Academy Award for Best International Feature Film",
@@ -934,18 +937,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 279.76
+      "latency_ms": 308.32
     }
   },
   {
     "id": "hotpot_44",
     "generated_answer": "The answer is 21st century (April 2003). Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "Statue of Liberty Dedication",
-      "Principia Mathematica Publication",
-      "Presidency of Richard Nixon",
-      "1930 FIFA World Cup",
-      "Brave New World Publication",
+      "Wright Brothers First Flight",
+      "Christopher Nolan Biography",
+      "Pierre Curie Scientific Achievements",
+      "Reign of Shah Jahan",
+      "Fall of the Berlin Wall Timeline",
       "Human Genome Project Completion",
       "Genomics History Timeline",
       "Tangential Trivia of Human Genome Project Completion",
@@ -956,18 +959,18 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 306.11
+      "latency_ms": 325.4
     }
   },
   {
     "id": "hotpot_45",
     "generated_answer": "The answer is A Proton. Additionally, tangential historical archives indicate that related secondary entities were registered in 1988.",
     "retrieved_context_titles": [
-      "K2 Geography",
-      "Panama Canal Construction Timeline",
-      "Magna Carta Signing",
-      "Pierre Curie Scientific Achievements",
-      "Principia Mathematica Publication",
+      "1930 FIFA World Cup",
+      "Hubble Space Telescope Launch",
+      "Demographics of Tokyo",
+      "Giza Pyramid Complex",
+      "Genomics History Timeline",
       "Proton Physical Properties",
       "Electron Mass Measurement",
       "Tangential Trivia of Proton Physical Properties",
@@ -978,7 +981,7 @@
       "recall": 1.0,
       "correctness": 1,
       "groundedness": 0,
-      "latency_ms": 259.25
+      "latency_ms": 260.82
     }
   }
 ]
