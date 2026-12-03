@@ -13,7 +13,7 @@ An automated LLM evaluation regression harness designed to catch subtle quality 
 
 ## 📌 Executive Summary & Motivation
 
-In production AI engineering, teams frequently tune RAG pipelines—switching embedding models, expanding vector search top-$k$ retrieval windows, or adding cross-encoder rerankers.
+In production AI engineering, teams frequently tune RAG pipelines—switching embedding models, expanding vector search top-k retrieval windows, or adding cross-encoder rerankers.
 
 A common anti-pattern is relying on a single aggregate "accuracy" score. A RAG modification might maintain or raise accuracy while quietly destroying groundedness (causing hallucinations) or tripling response latency. **RAGScope** decouples evaluation into **four independent axes**, evaluating baseline (**Pipeline A**) and candidate (**Pipeline B**) versions side-by-side against a frozen benchmark evaluation dataset of **45 HotpotQA multi-hop questions**:
 
