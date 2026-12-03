@@ -28,7 +28,7 @@ A common anti-pattern is relying on a single aggregate "accuracy" score. A RAG m
 
 - **Customer Support Bots:** Prevents shipping an updated retriever or prompt that sounds polite and accurate on the surface while hallucinating refund or policy details.
 - **Healthcare & Clinical Assistants:** Enforces strict context-only **Groundedness** so answers never extrapolate beyond verified clinical documents.
-- **Enterprise & Legal Search:** Catches **P95 Latency** regressions early when expanding top-$k$ retrieval windows or adding rerankers before rollout.
+- **Enterprise & Legal Search:** Catches **P95 Latency** regressions early when expanding top-k retrieval windows or adding rerankers before rollout.
 
 ---
 
